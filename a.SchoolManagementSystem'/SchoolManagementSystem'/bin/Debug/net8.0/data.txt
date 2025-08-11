@@ -1,0 +1,2 @@
+student: AZAN,10,azan@gmail.com,URDU,2
+student: UMAR,25,umar@gmail.com,OOP,1

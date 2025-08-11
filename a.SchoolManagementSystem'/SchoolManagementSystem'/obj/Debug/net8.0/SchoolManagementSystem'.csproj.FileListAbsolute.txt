@@ -1,0 +1,28 @@
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.exe
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.deps.json
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.runtimeconfig.json
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.dll
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.pdb
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.AssemblyInfoInputs.cache
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.AssemblyInfo.cs
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.csproj.CoreCompileInputs.cache
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.dll
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\refint\SchoolManagementSystem'.dll
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.pdb
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.genruntimeconfig.cache
+D:\c#\SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\ref\SchoolManagementSystem'.dll
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.GeneratedMSBuildEditorConfig.editorconfig
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.AssemblyInfoInputs.cache
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.AssemblyInfo.cs
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.csproj.CoreCompileInputs.cache
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.dll
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\refint\SchoolManagementSystem'.dll
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.pdb
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.exe
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.deps.json
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.runtimeconfig.json
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.dll
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\bin\Debug\net8.0\SchoolManagementSystem'.pdb
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\SchoolManagementSystem'.genruntimeconfig.cache
+D:\office work\c#\a.SchoolManagementSystem'\SchoolManagementSystem'\obj\Debug\net8.0\ref\SchoolManagementSystem'.dll

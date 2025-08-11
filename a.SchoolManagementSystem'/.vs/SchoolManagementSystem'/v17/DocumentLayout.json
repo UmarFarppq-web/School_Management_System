@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|d:\\office work\\c#\\a.schoolmanagementsystem\u0027\\schoolmanagementsystem\u0027\\main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|solutionrelative:schoolmanagementsystem\u0027\\main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|d:\\office work\\c#\\a.schoolmanagementsystem\u0027\\schoolmanagementsystem\u0027\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|solutionrelative:schoolmanagementsystem\u0027\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|d:\\office work\\c#\\a.schoolmanagementsystem\u0027\\schoolmanagementsystem\u0027\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|solutionrelative:schoolmanagementsystem\u0027\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|d:\\office work\\c#\\a.schoolmanagementsystem\u0027\\schoolmanagementsystem\u0027\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|solutionrelative:schoolmanagementsystem\u0027\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|d:\\office work\\c#\\a.schoolmanagementsystem\u0027\\schoolmanagementsystem\u0027\\interfaces\\iassignable .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|solutionrelative:schoolmanagementsystem\u0027\\interfaces\\iassignable .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|d:\\office work\\c#\\a.schoolmanagementsystem\u0027\\schoolmanagementsystem\u0027\\services\\teacher_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|solutionrelative:schoolmanagementsystem\u0027\\services\\teacher_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|d:\\office work\\c#\\a.schoolmanagementsystem\u0027\\schoolmanagementsystem\u0027\\services\\student_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|solutionrelative:schoolmanagementsystem\u0027\\services\\student_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|d:\\office work\\c#\\a.schoolmanagementsystem\u0027\\schoolmanagementsystem\u0027\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|solutionrelative:schoolmanagementsystem\u0027\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|d:\\office work\\c#\\a.schoolmanagementsystem\u0027\\schoolmanagementsystem\u0027\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543D77B1-7115-4553-B0C8-EE93DB7B835E}|SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027.csproj|solutionrelative:schoolmanagementsystem\u0027\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\MAIN\\Program.cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\u0027\\MAIN\\Program.cs",
+              "ToolTip": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\MAIN\\Program.cs",
+              "RelativeToolTip": "SchoolManagementSystem\u0027\\MAIN\\Program.cs",
+              "ViewState": "AgIAAF0AAAAALjMzM3MgwBUBAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:10:47.765Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\u0027\\Models\\Person.cs",
+              "ToolTip": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Person.cs",
+              "RelativeToolTip": "SchoolManagementSystem\u0027\\Models\\Person.cs",
+              "ViewState": "AgIAACwAAAAAzczMzMwUwA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:34:51.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\u0027\\Models\\Course.cs",
+              "ToolTip": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Course.cs",
+              "RelativeToolTip": "SchoolManagementSystem\u0027\\Models\\Course.cs",
+              "ViewState": "AgIAABYAAAAA9v////8PwB8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:30:44.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAssignable .cs",
+              "DocumentMoniker": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Interfaces\\IAssignable .cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\u0027\\Interfaces\\IAssignable .cs",
+              "ToolTip": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Interfaces\\IAssignable .cs",
+              "RelativeToolTip": "SchoolManagementSystem\u0027\\Interfaces\\IAssignable .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:42:38.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\u0027\\Models\\Department.cs",
+              "ToolTip": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Department.cs",
+              "RelativeToolTip": "SchoolManagementSystem\u0027\\Models\\Department.cs",
+              "ViewState": "AgIAAOEAAAAAMjMzMzMNwCEBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:38:40.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Teacher_Service.cs",
+              "DocumentMoniker": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Services\\Teacher_Service.cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\u0027\\Services\\Teacher_Service.cs",
+              "ToolTip": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Services\\Teacher_Service.cs",
+              "RelativeToolTip": "SchoolManagementSystem\u0027\\Services\\Teacher_Service.cs",
+              "ViewState": "AgIAAGoAAACAfZmZmZkbwHYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:45:48.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student_Service.cs",
+              "DocumentMoniker": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Services\\Student_Service.cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\u0027\\Services\\Student_Service.cs",
+              "ToolTip": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Services\\Student_Service.cs",
+              "RelativeToolTip": "SchoolManagementSystem\u0027\\Services\\Student_Service.cs",
+              "ViewState": "AgIAALQAAAAAKjMzM7MfwHYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:44:54.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\u0027\\Models\\Teacher.cs",
+              "ToolTip": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Teacher.cs",
+              "RelativeToolTip": "SchoolManagementSystem\u0027\\Models\\Teacher.cs",
+              "ViewState": "AgIAABsAAACA/P////8XwC8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:37:24.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\u0027\\Models\\Student.cs",
+              "ToolTip": "D:\\office work\\c#\\a.SchoolManagementSystem\u0027\\SchoolManagementSystem\u0027\\Models\\Student.cs",
+              "RelativeToolTip": "SchoolManagementSystem\u0027\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:36:20.499Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
